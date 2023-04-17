@@ -15,14 +15,19 @@
 
 - "Ensure text remains visible during webfont load"
 - "Avoid enormous network payloads Total size was 4,489 KiB"
+- "Avoid chaining critical requests 17 chains found"
+- "Largest contentful paint element 1 element found"
 
 ## Cumulative Layout Shift (CLS)
 
 ### Oppertunities
 
+Geen
+
 ### Diagnostics
 
 - "Image elements do not have explicit width and height"
+- "Avoid non-composited animations 3 animated elements found"
 
 ## First Contentful Paint (FCP)
 
@@ -34,6 +39,7 @@
 ### Diagnostics
 
 - "Ensure text remains visible during webfont load"
+- "Avoid chaining critical requests 17 chains found"
 
 ## Speed Index (SI)
 
@@ -45,6 +51,7 @@
 ### Diagnostics
 
 - "Serve static assets with an efficient cache policy 195 resources found"
+- "Keep request counts low and transfer sizes small 655 requests • 4,489 KiB"
 
 ## Total Blocking Time (TBT)
 
@@ -59,3 +66,4 @@
 - "Minimise main-thread work 16.1 s"
 - "Reduce the impact of third-party code Third-party code blocked the main thread for 490 ms"
 - "Reduce JavaScript execution time 9.2 s"
+- "Avoid long main-thread tasks 20 long tasks found"
