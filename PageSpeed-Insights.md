@@ -1,1 +1,2 @@
-Welcome to the sprint-10-deeltaak wiki!
+[Link naar insight voor mobile](https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=mobile)
+[Link naar insight voor desktop](https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=desktop)
