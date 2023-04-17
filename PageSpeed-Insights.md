@@ -7,8 +7,8 @@
 
 ### Oppertunities
 
-"Reduce unused JavaScript"
-"Minify JavaScript"
+- "Reduce unused JavaScript"
+- "Minify JavaScript"
 
 ## Cumulative Layout Shift (CLS)
 
