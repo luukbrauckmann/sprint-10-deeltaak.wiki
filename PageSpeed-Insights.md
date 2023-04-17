@@ -7,9 +7,11 @@
 ### Oppertunities
 
 - "Reduce unused JavaScript"
+
 Je kunt de ongebruikte JavaScript op verschillende manieren vinden. De makkelijkste manier is via de DevTools. Hier kun je in de sources en via een lighthouse test achterhalen welke blokken code ongebruikt zijn. Je kunt ook een bundler, zoals Webpack installeren in je applicatie. Die kan aangeven welke blokken code ongebruikt zijn en eventueel eruit filteren bij het builden. Wat ook kan helpen is je JavaScript bundelen en alleen includen waar je het echt gaat gebruiken.
 
 - "Minify JavaScript"
+
 Je kunt de JavaScript minifyen met behulp van een compression tool, zoals Terser die alle onnodige witruimtes en code weg haalt.
 
 - "Reduce unused CSS"
