@@ -20,7 +20,7 @@
 
 ### Oppertunities
 
-"Minify JavaScript"
+- "Minify JavaScript"
 
 ## Speed Index (SI)
 
@@ -32,4 +32,4 @@
 
 ### Oppertunities
 
-"Defer off-screen images"
+- "Defer off-screen images"
