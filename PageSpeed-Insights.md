@@ -5,26 +5,31 @@
 
 ## Largest Contentful Paint (LCP)
 
-Oppertunities
+### Oppertunities
 
 "Reduce unused JavaScript"
 "Minify JavaScript"
 
 ## Cumulative Layout Shift (CLS)
 
-Oppertunities
+### Oppertunities
 
 ***
 
 ## First Contentful Paint (FCP)
 
-Oppertunities
+### Oppertunities
 
 "Minify JavaScript"
 
 ## Speed Index (SI)
+
+### Oppertunities
+
 ***
 
 ## Total Blocking Time (TBT)
+
+### Oppertunities
 
 "Defer off-screen images"
