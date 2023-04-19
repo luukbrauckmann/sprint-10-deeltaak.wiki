@@ -26,10 +26,7 @@ Font bestanden kunnen grote bestanden zijn. Deze bestanden hebben tijd nodig om 
 
 - "Avoid enormous network payloads Total size was 4,489 KiB"
 
-DAlle bestanden, zoals de html, CSS & JavaScript, maar ook assets, zoals afbeeldingen en webfonts vormen samen payloads. Wanneer je heel veel of te grote bestanden ophaalt overschrijd je uiteindelijk de norm van 1,600KiB. Dit kun je oplossen door bepaalde requests uit te stellen totdat ze echt nodig zijn. Je kunt je request minifyen en compressen. Je kunt moderne afbeelding formatten gebruiken, zoals WebP. Je kunt je afbeeldingen ook compressen.
-
-- "Avoid chaining critical requests 17 chains found"
-- "Largest contentful paint element 1 element found"
+Alle bestanden, zoals de html, CSS & JavaScript, maar ook assets, zoals afbeeldingen en webfonts vormen samen payloads. Wanneer je heel veel of te grote bestanden ophaalt overschrijd je uiteindelijk de norm van 1,600KiB. Dit kun je oplossen door bepaalde requests uit te stellen totdat ze echt nodig zijn. Je kunt je request minifyen en compressen. Je kunt moderne afbeelding formatten gebruiken, zoals WebP. Je kunt je afbeeldingen ook compressen.
 
 ## Cumulative Layout Shift (CLS)
 
@@ -40,26 +37,42 @@ Geen
 ### Diagnostics
 
 - "Image elements do not have explicit width and height"
-- "Avoid non-composited animations 3 animated elements found"
+
+Foto's hebben geen breedte en hoogte geset. Zet een breedte en een hoogte voor het foto element.
 
 ## First Contentful Paint (FCP)
 
 ### Oppertunities
 
 - "Minify JavaScript"
+
+De JavaScript bevat nog veel onnodige tekens en witruimtes. Je kunt de JavaScript minifyen met behulp van een compression tool, zoals Terser die alle onnodige witruimtes en code weg haalt.
+
 - "Reduce unused CSS"
+
+Er wordt veel CSS ingeladen waarvan een groot deel niet gebruikt wordt. Stel het inladen van niet kritieke CSS uit. Je kunt met packages als PurgeCSS ongebruikte CSS uit je build bestanden halen. 
 
 ### Diagnostics
 
 - "Ensure text remains visible during webfont load"
-- "Avoid chaining critical requests 17 chains found"
+
+Font bestanden kunnen grote bestanden zijn. Deze bestanden hebben tijd nodig om in te laden. Tijdens het inladen is alle text transparant. Door aan de `@font-face` in de CSS `font-display: swap;` toe te voegen. Dit verteld de browser dat wanneer de font nog niet is ingeladen dat ze de font van je systeem moeten gebruiken. Dit voorkomt de transparante tekst.
+
+- "Avoid enormous network payloads Total size was 4,489 KiB"
+
+Alle bestanden, zoals de html, CSS & JavaScript, maar ook assets, zoals afbeeldingen en webfonts vormen samen payloads. Wanneer je heel veel of te grote bestanden ophaalt overschrijd je uiteindelijk de norm van 1,600KiB. Dit kun je oplossen door bepaalde requests uit te stellen totdat ze echt nodig zijn. Je kunt je request minifyen en compressen. Je kunt moderne afbeelding formatten gebruiken, zoals WebP. Je kunt je afbeeldingen ook compressen.
 
 ## Speed Index (SI)
 
 ### Oppertunities
 
 - "Serve images in next-gen formats"
+
+De foto's die ingeladen worden jpg's. Dit is een oudere format. Door een nieuwe format te gebruiken, zoals WebP kun je performance winnen, omdat die format tot wel 26% kleiner is dan PNG.
+
 - "Efficiently encode images"
+
+Voorkom het laden van te grote en scherpe foto's. Dit kun je oplossen door je foto's de downloaden via een CDN, of je kunt ze zelf met een tool compressen.
 
 ### Diagnostics
 
