@@ -77,7 +77,8 @@ Voorkom het laden van te grote en scherpe foto's. Dit kun je oplossen door je fo
 ### Diagnostics
 
 - "Serve static assets with an efficient cache policy 195 resources found"
-- "Keep request counts low and transfer sizes small 655 requests • 4,489 KiB"
+
+Veel assets worden elke keer ingeladen. Veel van deze assets kunnen gecached worden. Door de assets te cachen kan het sneller ingeladen worden.
 
 ## Total Blocking Time (TBT)
 
