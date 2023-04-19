@@ -1,6 +1,6 @@
 # PageSpeed Insights
 
-[Link naar insight voor mobile](https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=mobile)
+[Link naar insight](https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=mobile)
 
 ## Largest Contentful Paint (LCP)
 
