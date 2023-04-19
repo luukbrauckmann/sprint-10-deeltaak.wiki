@@ -8,18 +8,26 @@
 
 - "Reduce unused JavaScript"
 
-Je kunt de ongebruikte JavaScript op verschillende manieren vinden. De makkelijkste manier is via de DevTools. Hier kun je in de sources en via een lighthouse test achterhalen welke blokken code ongebruikt zijn. Je kunt ook een bundler, zoals Webpack installeren in je applicatie. Die kan aangeven welke blokken code ongebruikt zijn en eventueel eruit filteren bij het builden. Wat ook kan helpen is je JavaScript bundelen en alleen includen waar je het echt gaat gebruiken.
+Er wordt veel JavaScript ingeladen waarvan een groot deel niet gebruikt wordt. Je kunt de ongebruikte JavaScript op verschillende manieren vinden. De makkelijkste manier is via de DevTools. Hier kun je in de sources en via een lighthouse test achterhalen welke blokken code ongebruikt zijn. Je kunt ook een bundler, zoals Webpack installeren in je applicatie. Die kan aangeven welke blokken code ongebruikt zijn en eventueel eruit filteren bij het builden. Wat ook kan helpen is je JavaScript bundelen en alleen includen waar je het echt gaat gebruiken.
 
 - "Minify JavaScript"
 
-Je kunt de JavaScript minifyen met behulp van een compression tool, zoals Terser die alle onnodige witruimtes en code weg haalt.
+De JavaScript bevat nog veel onnodige tekens en witruimtes. Je kunt de JavaScript minifyen met behulp van een compression tool, zoals Terser die alle onnodige witruimtes en code weg haalt.
 
 - "Reduce unused CSS"
+
+Er wordt veel CSS ingeladen waarvan een groot deel niet gebruikt wordt. Stel het inladen van niet kritieke CSS uit. Je kunt met packages als PurgeCSS ongebruikte CSS uit je build bestanden halen. 
 
 ### Diagnostics
 
 - "Ensure text remains visible during webfont load"
+
+Font bestanden kunnen grote bestanden zijn. Deze bestanden hebben tijd nodig om in te laden. Tijdens het inladen is alle text transparant. Door aan de `@font-face` in de CSS `font-display: swap;` toe te voegen. Dit verteld de browser dat wanneer de font nog niet is ingeladen dat ze de font van je systeem moeten gebruiken. Dit voorkomt de transparante tekst.
+
 - "Avoid enormous network payloads Total size was 4,489 KiB"
+
+DAlle bestanden, zoals de html, CSS & JavaScript, maar ook assets, zoals afbeeldingen en webfonts vormen samen payloads. Wanneer je heel veel of te grote bestanden ophaalt overschrijd je uiteindelijk de norm van 1,600KiB. Dit kun je oplossen door bepaalde requests uit te stellen totdat ze echt nodig zijn. Je kunt je request minifyen en compressen. Je kunt moderne afbeelding formatten gebruiken, zoals WebP. Je kunt je afbeeldingen ook compressen.
+
 - "Avoid chaining critical requests 17 chains found"
 - "Largest contentful paint element 1 element found"
 
