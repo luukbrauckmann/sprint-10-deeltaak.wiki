@@ -85,12 +85,27 @@ Veel assets worden elke keer ingeladen. Veel van deze assets kunnen gecached wor
 ### Oppertunities
 
 - "Defer off-screen images"
+
+Tijdens het laden worden er foto's ingeladen die niet direct te zien zijn op het scherm. Je kunt het laden van deze foto's uitstellen door ze te lazy-loaden. Dit kun je doen door een property aan de img tag in de html toe te voegen.
+
 - "Avoid serving legacy JavaScript to modern browsers"
+
+Door scripts voor oude browsers of oude scripts te serveren gaat de laadtijd van je website achteruit. Dit kun je oplossen door met polyfills & transforms. Dit zorgt ervoor dat oude browser de JavaScript wel kunnen gebruiken. Je kunt voor je gebundelde JavaScript ook een module/nomodule feature detection strategie toepassen om de hoeveelheid code naar de browser te reduceren.
 
 ### Diagnostics
 
 - "Avoid an excessive DOM size 5,493 elements"
+
+Voorkom een te grote DOM tree. Dit kun je voorkomen door onnodige element weg te laten. Een voorbeeld van hoe je dit kunt bereiken is m.b.v een virtual scroll.
+
 - "Minimise main-thread work 16.1 s"
+
+Dit komt doordat er teveel JavaScript wordt aangeroepen. Teveel functies ondernemen actie. Dit kun je voorkomen door kleiner bundles JavaScript in te laden. Je kunt je input handlers debouncen. Je kunt ook gebruik maken van web workers om een deel van de lading van de main thread af te halen.
+
 - "Reduce the impact of third-party code Third-party code blocked the main thread for 490 ms"
+
+3e partij code kan je laad tijd vertragen. Zorg dat deze bestanden pas ingeladen worden wanneer je pagina al is geladen.
+
 - "Reduce JavaScript execution time 9.2 s"
-- "Avoid long main-thread tasks 20 long tasks found"
+
+Zorg ervoor dat er minder JavaScript ingeladen wordt. Dit kun je oplossen door kleinere JavaScript payloads te laden.
